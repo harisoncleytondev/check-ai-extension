@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.footer {
+  text-align: center;
+  padding: 8px;
+  font-size: 10px;
+  border-top: 1px solid #eee;
+}
+
+.footer a {
+  color: #cc0000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  color: #111111;
+}
+
+html,
+body {
+  width: 320px;
+  background: #ffffff;
+  color: #111111;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 16px 12px;
+  border-bottom: 2px solid #111111;
+}
+
+.brand {
+  font-family: "Fraunces", serif;
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  line-height: 1;
+}
+
+.brand-chec {
+  color: #111111;
+}
+
+.brand-ai {
+  color: #cc0000;
+}
+
+.tagline {
+  font-size: 10px;
+  color: #777777;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.state {
+  padding: 20px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.idle-icon {
+  margin-bottom: 14px;
+}
+
+.idle-title {
+  font-family: "Fraunces", serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111111;
+  text-align: center;
+  margin-bottom: 6px;
+  letter-spacing: -0.3px;
+}
+
+.idle-desc {
+  font-size: 12.5px;
+  color: #777777;
+  text-align: center;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  padding: 0 6px;
+}
+
+.btn-primary {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #111111;
+  color: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 10px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s;
+  letter-spacing: 0.01em;
+}
+
+.btn-primary:hover {
+  background: #cc0000;
+  border-color: #cc0000;
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
