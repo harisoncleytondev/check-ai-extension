@@ -30,4 +30,4 @@ Não substitui checagem profissional; é uma ferramenta de apoio rápido.
 
 ### Backend
 
-[Acesse o backend CheckAI](https://github.com/williamdev20/check-ai-alpha-version)
+[Acesse o backend CheckAI](https://github.com/williamdev20/chec-ai-backend)
