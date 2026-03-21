@@ -1,4 +1,4 @@
-# CheckAI - Extensão de Navegador
+# ChecAI - Extensão de Navegador
 
 O CheckAI é uma extensão de navegador que permite verificar rapidamente a veracidade de informações encontradas em imagens na internet. Usando OCR (Reconhecimento Óptico de Caracteres), a extensão lê textos de cartazes, posts ou imagens e indica se a informação é confiável ou possivelmente falsa.
 
