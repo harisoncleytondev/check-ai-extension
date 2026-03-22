@@ -205,7 +205,7 @@ function startSelection() {
       const formData = new FormData();
       formData.append("img", blob, "image.jpg");
 
-      const API_URL = "https://vps.harisoncleyton.tech";
+      const API_URL = "https://vps.harisoncleyton.tech/checai";
 
       const startResponse = await fetch(`${API_URL}/start-check`, {
         method: "POST",
